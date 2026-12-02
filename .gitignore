@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+__pycache__/
+rtc-bleed-ca.crt
+.DS_Store
+/presentazione/RTC-Bleed.key
